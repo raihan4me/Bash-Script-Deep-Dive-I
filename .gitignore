@@ -1,0 +1,8 @@
+var/backups/
+var/log/
+var/run/
+srv/app/logs/
+srv/app/data/uploads/
+srv/www/
+*.gz
+*.sha256
